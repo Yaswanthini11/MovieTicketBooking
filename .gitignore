@@ -12,3 +12,7 @@ obj/
 
 # Local configuration
 appsettings.Development.json
+
+# Test output and coverage reports
+TestResults/
+CoverageReport/

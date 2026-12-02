@@ -15,6 +15,7 @@ using MovieTicketBooking.Services.Interfaces;
 using Scalar.AspNetCore;
 using System.Text;
 
+
 var builder = WebApplication.CreateBuilder(args);
 
 // 1. Register controllers
@@ -175,9 +176,15 @@ app.UseAuthorization();
 
 // 23. Seed Identity roles and Admin account
 await DbSeeder.SeedAsync(app.Services, app.Configuration);
+app.MapOpenApi();
+app.MapScalarApiReference();
 
 // 24. Map controllers
 app.MapControllers();
 
 // 25. Run application
 app.Run();
+
+public partial class Program
+{
+}

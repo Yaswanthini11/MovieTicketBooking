@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="MovieTicketBooking.Tests/MovieTicketBooking.Tests.csproj" />
   <Project Path="MovieTicketBooking/MovieTicketBooking.csproj" />
 </Solution>
